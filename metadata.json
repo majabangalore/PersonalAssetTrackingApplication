@@ -1,0 +1,10 @@
+{
+  "name": "Gold Vault & Bill Inventory",
+  "description": "Gold asset inventory tracker with AI bill scanning, locker location management, and real-time portfolio valuation dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
